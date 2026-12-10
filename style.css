@@ -1,1 +1,211 @@
 /* La feuille de style unique de tout le site. */
+/* Variables de couleurs pour garder une ambiance bleutée et joyeuse */
+:root {
+    --bleu-fond: #e8f4fc;
+    --bleu-clair: #cfe8fa;
+    --bleu-roblox: #00a2ff;
+    --bleu-fonce: #0074c7;
+    --texte-sombre: #102a43;
+    --texte-doux: #334e68;
+    --blanc: #ffffff;
+}
+
+/* Réinitialisation de base et typographie */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+    background-color: var(--bleu-fond);
+    color: var(--texte-sombre);
+    line-height: 1.6;
+}
+
+/* Barre de navigation en haut */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--blanc);
+    padding: 15px 30px;
+    box-shadow: 0 4px 12px rgba(0, 162, 255, 0.12);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.3rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: var(--bleu-roblox);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--texte-sombre);
+    font-weight: 700;
+    padding: 8px 12px;
+    border-radius: 10px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-links a:hover {
+    background-color: var(--bleu-clair);
+    color: var(--bleu-fonce);
+}
+
+/* Section principale d'accueil (Hero) */
+.hero {
+    background: linear-gradient(135deg, #00b4ff 0%, #0074c7 100%);
+    color: var(--blanc);
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero-content {
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 16px;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    margin-bottom: 28px;
+}
+
+/* Bouton principal joyeux */
+.btn-primary {
+    display: inline-block;
+    background-color: var(--blanc);
+    color: var(--bleu-fonce);
+    text-decoration: none;
+    font-weight: 800;
+    padding: 12px 24px;
+    border-radius: 999px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    background-color: var(--bleu-clair);
+}
+
+/* Section catégorie d'âge et voice chat */
+.settings-section {
+    max-width: 820px;
+    margin: 40px auto;
+    background-color: var(--blanc);
+    padding: 32px;
+    border-radius: 20px;
+    box-shadow: 0 6px 20px rgba(0, 162, 255, 0.1);
+}
+
+.settings-section h2 {
+    color: var(--bleu-fonce);
+    margin-bottom: 14px;
+}
+
+.settings-section p {
+    color: var(--texte-doux);
+    margin-bottom: 14px;
+}
+
+.video-link {
+    display: inline-block;
+    margin-top: 8px;
+    background-color: var(--bleu-roblox);
+    color: var(--blanc);
+    text-decoration: none;
+    font-weight: 700;
+    padding: 10px 18px;
+    border-radius: 12px;
+    transition: background-color 0.2s ease;
+}
+
+.video-link:hover {
+    background-color: var(--bleu-fonce);
+}
+
+/* Section carrousel sur skins_robux.html */
+.carousel-section {
+    max-width: 820px;
+    margin: 40px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.carousel-section h1 {
+    color: var(--bleu-fonce);
+    margin-bottom: 10px;
+}
+
+.carousel-section > p {
+    color: var(--texte-doux);
+    margin-bottom: 24px;
+}
+
+.carousel-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    background-color: var(--blanc);
+    padding: 24px;
+    border-radius: 24px;
+    box-shadow: 0 8px 24px rgba(0, 162, 255, 0.14);
+}
+
+.carousel-slide {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.carousel-slide img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    border-radius: 16px;
+    object-fit: cover;
+}
+
+#carousel-caption {
+    font-weight: 700;
+    color: var(--texte-sombre);
+}
+
+.carousel-btn {
+    background-color: var(--bleu-roblox);
+    color: var(--blanc);
+    border: none;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.carousel-btn:hover {
+    background-color: var(--bleu-fonce);
+    transform: scale(1.06);
+}
