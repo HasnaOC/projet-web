@@ -1,0 +1,362 @@
+/* ============================================================
+   GUIDE ROBLOX — feuille de style commune aux 3 pages
+   Couleurs : gris foncé Roblox, blanc des cartes, rouge du logo
+   ============================================================ */
+
+/* ===== 1. Réglages généraux ===== */
+
+* {
+  box-sizing: border-box; /* les marges ne s'ajoutent pas à la largeur */
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #f2f4f5; /* gris très clair, comme l'interface Roblox */
+  color: #1b1b1f; /* gris presque noir pour le texte */
+  line-height: 1.65;
+}
+
+a {
+  color: #e2231a; /* rouge Roblox */
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+img {
+  max-width: 100%; /* aucune image ne dépasse son cadre */
+  display: block;
+}
+
+
+/* ===== 2. Menu de navigation ===== */
+
+.menu {
+  background: #1b1b1f; /* barre sombre en haut */
+  position: sticky; /* reste collée en haut au défilement */
+  top: 0;
+  z-index: 10;
+}
+
+.menu ul {
+  list-style: none; /* pas de puces */
+  margin: 0 auto;
+  padding: 0 20px;
+  max-width: 1000px;
+  display: flex; /* les liens côte à côte */
+  gap: 8px;
+  height: 60px;
+  align-items: center;
+}
+
+.menu a {
+  display: block;
+  padding: 8px 16px;
+  border-radius: 6px;
+  color: #d8dce0; /* gris clair sur fond sombre */
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.menu a:hover {
+  background: #2e2e35;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.menu a.actif {
+  background: #e2231a;
+  color: #ffffff;
+}
+
+
+/* ===== 3. Bandeau de titre ===== */
+
+header {
+  background: #ffffff;
+  border-bottom: 1px solid #e0e3e6;
+  padding: 48px 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0 0 10px;
+  font-size: 2.1rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+header p {
+  margin: 0 auto;
+  max-width: 620px;
+  color: #5c6470;
+  font-size: 1.02rem;
+}
+
+
+/* ===== 4. Conteneur principal ===== */
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+}
+
+/* chaque <section> devient une carte blanche */
+main section {
+  background: #ffffff;
+  border: 1px solid #e0e3e6;
+  border-radius: 10px;
+  padding: 28px;
+  margin-bottom: 20px;
+}
+
+main section h2 {
+  margin: 0 0 12px;
+  font-size: 1.45rem;
+  font-weight: 700;
+}
+
+/* le paragraphe d'intro de chaque section */
+main section > p {
+  margin: 0 0 20px;
+  color: #4a515b;
+}
+
+main section p {
+  margin: 0 0 14px;
+}
+
+main section p:last-child {
+  margin-bottom: 0;
+}
+
+
+/* ===== 5. Listes numérotées (accueil) ===== */
+
+.liste-simple {
+  margin: 0 0 20px;
+  padding-left: 22px;
+  color: #4a515b;
+}
+
+.liste-simple li {
+  margin-bottom: 8px;
+}
+
+.liste-simple strong {
+  color: #1b1b1f;
+}
+
+
+/* ===== 6. Vidéo intégrée (accueil) ===== */
+
+.video {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9; /* garde les proportions même sur mobile */
+  margin: 20px 0;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #000;
+}
+
+.video iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+
+/* ===== 7. Carrousel de skins (page skins) ===== */
+
+.galerie {
+  text-align: center;
+}
+
+.galerie h2 {
+  margin-bottom: 24px;
+}
+
+.carrousel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+/* le cadre qui contient les images */
+.images {
+  width: 320px;
+  aspect-ratio: 2 / 3; /* portrait, comme tes images 400x600 */
+  overflow: hidden;
+  border-radius: 10px;
+  background: #f2f4f5;
+  border: 1px solid #e0e3e6;
+}
+
+.images img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* remplit le cadre sans déformer */
+}
+
+/* les flèches */
+.fleche {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 1px solid #e0e3e6;
+  background: #ffffff;
+  color: #1b1b1f;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.fleche:hover {
+  background: #e2231a;
+  border-color: #e2231a;
+  color: #ffffff;
+}
+
+.compteur {
+  margin: 18px 0 0;
+  color: #5c6470;
+  font-size: 0.9rem;
+}
+
+
+/* ===== 8. Étapes d'achat des Robux (page skins) ===== */
+
+.achat-robux > p {
+  margin-bottom: 24px;
+}
+
+.etapes {
+  display: flex;
+  flex-direction: column; /* les étapes les unes sous les autres */
+  gap: 20px;
+}
+
+/* chaque étape : texte à gauche, image à droite */
+.etapes > div {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 24px;
+  align-items: center;
+  background: #f7f8f9;
+  border: 1px solid #e0e3e6;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.etapes h3 {
+  margin: 0 0 8px;
+  font-size: 1.05rem;
+}
+
+.etapes p {
+  margin: 0;
+  color: #4a515b;
+  font-size: 0.94rem;
+}
+
+.etapes img {
+  width: 100%;
+  aspect-ratio: 3 / 2; /* paysage, comme tes captures 600x400 */
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #e0e3e6;
+}
+
+
+/* ===== 9. Les jeux (page jeux) ===== */
+
+/* chaque fiche de jeu : image à gauche, texte à droite */
+main article {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 20px;
+  align-items: start;
+  padding: 20px 0;
+  border-top: 1px solid #e0e3e6;
+}
+
+main article img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #e0e3e6;
+}
+
+main article h3 {
+  margin: 0 0 6px;
+  font-size: 1.08rem;
+}
+
+main article p {
+  margin: 0;
+  color: #4a515b;
+  font-size: 0.94rem;
+}
+
+
+/* ===== 10. Pied de page ===== */
+
+footer {
+  background: #1b1b1f;
+  color: #9aa1ab;
+  text-align: center;
+  padding: 28px 20px;
+  font-size: 0.85rem;
+}
+
+footer p {
+  margin: 0;
+}
+
+
+/* ===== 11. Mobile ===== */
+
+@media (max-width: 700px) {
+
+  header {
+    padding: 32px 20px;
+  }
+
+  header h1 {
+    font-size: 1.6rem;
+  }
+
+  main section {
+    padding: 20px;
+  }
+
+  /* les fiches de jeu passent en une seule colonne */
+  main article {
+    grid-template-columns: 1fr;
+  }
+
+  /* les étapes d'achat aussi */
+  .etapes > div {
+    grid-template-columns: 1fr;
+  }
+
+  /* le carrousel rétrécit */
+  .images {
+    width: 240px;
+  }
+
+  .fleche {
+    width: 38px;
+    height: 38px;
+  }
+}
