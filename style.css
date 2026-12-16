@@ -31,7 +31,15 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 20px;
+    gap: 15px;
+}
+
+/* Regroupement du logo et du bouton EN */
+.identite {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex-shrink: 0;
 }
 
 /* Logo et texte */
@@ -52,6 +60,23 @@ body {
     height: 42px;
     object-fit: cover;
     border-radius: 50%;
+}
+
+/* Bouton de traduction EN */
+#langue {
+    background-color: #E2231A;
+    color: white;
+    border: none;
+    padding: 7px 10px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+#langue:hover {
+    background-color: white;
+    color: #191919;
 }
 
 /* Liens des pages */
@@ -212,8 +237,7 @@ main img {
    PAGE SKINS ET ROBUX
 ========================================= */
 
-/* CARROUSEL */
-
+/* Carrousel */
 .carrousel {
     display: flex;
     align-items: center;
@@ -391,7 +415,6 @@ body.mode-sombre main a {
 ========================================= */
 
 @media screen and (max-width: 900px) {
-
     .menu {
         flex-wrap: wrap;
         justify-content: center;
@@ -412,6 +435,10 @@ body.mode-sombre main a {
     .menu {
         flex-direction: column;
         gap: 15px;
+    }
+
+    .identite {
+        justify-content: center;
     }
 
     .menu ul {
