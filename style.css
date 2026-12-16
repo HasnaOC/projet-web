@@ -1,6 +1,6 @@
-/* =================================
-   1. STYLE GENERAL DU SITE
-================================= */
+/* =========================================
+   STYLE GENERAL DU SITE
+========================================= */
 
 /* Enlever les marges par défaut */
 * {
@@ -15,11 +15,12 @@ body {
     background-color: #F2F2F2;
     color: #191919;
     line-height: 1.6;
+    --taille-texte: 1;
 }
 
-/* =================================
-   2. MENU DE NAVIGATION
-================================= */
+/* =========================================
+   MENU DE NAVIGATION
+========================================= */
 
 .menu {
     background-color: #191919;
@@ -27,35 +28,84 @@ body {
     position: sticky;
     top: 0;
     z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
 }
 
+/* Logo et texte */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+/* Image du logo */
+.logo img {
+    width: 42px;
+    height: 42px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* Liens des pages */
 .menu ul {
     list-style: none;
     display: flex;
+    align-items: center;
     justify-content: center;
-    gap: 40px;
+    gap: 25px;
 }
 
 .menu a {
     color: white;
     text-decoration: none;
     font-weight: bold;
-    font-size: 16px;
+    font-size: calc(16px * var(--taille-texte));
 }
 
-/* Changement de couleur au survol */
+/* Survol des liens */
 .menu a:hover {
     color: #E2231A;
 }
 
-/* Page actuellement sélectionnée */
+/* Page sélectionnée */
 .menu a.actif {
     color: #E2231A;
 }
 
-/* =================================
-   3. EN-TETE DES PAGES
-================================= */
+/* Boutons du menu */
+.outils {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.outils button {
+    background-color: white;
+    color: #191919;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.outils button:hover {
+    background-color: #E2231A;
+    color: white;
+}
+
+/* =========================================
+   EN-TETE DES PAGES
+========================================= */
 
 header {
     background-color: #E2231A;
@@ -65,19 +115,19 @@ header {
 }
 
 header h1 {
-    font-size: 36px;
+    font-size: calc(36px * var(--taille-texte));
     margin-bottom: 15px;
 }
 
 header p {
-    font-size: 17px;
+    font-size: calc(17px * var(--taille-texte));
     max-width: 800px;
     margin: auto;
 }
 
-/* =================================
-   4. CONTENU PRINCIPAL
-================================= */
+/* =========================================
+   CONTENU PRINCIPAL
+========================================= */
 
 main {
     max-width: 1100px;
@@ -93,22 +143,23 @@ main section {
     border-radius: 8px;
 }
 
-/* Titres des sections */
+/* Titres */
 h2 {
     color: #E2231A;
     margin-bottom: 15px;
-    font-size: 25px;
+    font-size: calc(25px * var(--taille-texte));
 }
 
-/* Sous-titres */
 h3 {
     color: #191919;
     margin-bottom: 10px;
+    font-size: calc(20px * var(--taille-texte));
 }
 
 /* Paragraphes */
 p {
     margin-bottom: 15px;
+    font-size: calc(16px * var(--taille-texte));
 }
 
 /* Liens dans le contenu */
@@ -117,9 +168,9 @@ main a {
     font-weight: bold;
 }
 
-/* =================================
-   5. LISTES
-================================= */
+/* =========================================
+   LISTES
+========================================= */
 
 .liste-simple {
     padding-left: 25px;
@@ -128,11 +179,12 @@ main a {
 
 .liste-simple li {
     margin-bottom: 8px;
+    font-size: calc(16px * var(--taille-texte));
 }
 
-/* =================================
-   6. IMAGES ET VIDEOS
-================================= */
+/* =========================================
+   IMAGES ET VIDEOS
+========================================= */
 
 main img {
     max-width: 100%;
@@ -156,37 +208,50 @@ main img {
     border-radius: 8px;
 }
 
-/* =================================
-   7. PAGE SKINS ET ROBUX
-================================= */
+/* =========================================
+   PAGE SKINS ET ROBUX
+========================================= */
 
-/* Zone du carrousel */
+/* CARROUSEL */
+
 .carrousel {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 15px;
-    overflow: hidden;
+    width: 100%;
 }
 
-/* Images du carrousel */
+/* Fenêtre du carrousel */
+.fenetre-carrousel {
+    width: 400px;
+    max-width: 75%;
+    min-width: 0;
+    overflow: hidden;
+    flex-shrink: 1;
+    border-radius: 10px;
+    touch-action: pan-y;
+}
+
+/* Bande des images */
 .images {
     display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 15px;
-    overflow: hidden;
+    width: 100%;
+    gap: 0;
+    transition: transform 0.4s ease;
 }
 
-/* Images des styles */
+/* Chaque image */
 .images img {
-    width: 220px;
-    height: 280px;
-    object-fit: cover;
+    flex: 0 0 100%;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 2 / 3;
+    object-fit: contain;
     border-radius: 10px;
 }
 
-/* Flèches du carrousel */
+/* Flèches */
 .fleche {
     background-color: #191919;
     color: white;
@@ -195,13 +260,14 @@ main img {
     font-size: 20px;
     border-radius: 6px;
     cursor: pointer;
+    flex-shrink: 0;
 }
 
 .fleche:hover {
     background-color: #E2231A;
 }
 
-/* Compteur des images */
+/* Compteur */
 .compteur {
     text-align: center;
     font-weight: bold;
@@ -213,7 +279,7 @@ main img {
     margin-top: 25px;
 }
 
-/* Etapes d'achat */
+/* Étapes d'achat */
 .etapes {
     display: flex;
     flex-direction: column;
@@ -222,12 +288,15 @@ main img {
 
 .etapes img {
     max-width: 350px;
+    width: 100%;
+    height: auto;
     margin: 10px auto;
+    object-fit: contain;
 }
 
-/* =================================
-   8. PAGE JEUX
-================================= */
+/* =========================================
+   PAGE JEUX
+========================================= */
 
 /* Articles des jeux */
 article {
@@ -244,45 +313,7 @@ article img {
     margin-bottom: 10px;
 }
 
-/* =================================
-   9. PIED DE PAGE
-================================= */
-
-footer {
-    background-color: #191919;
-    color: white;
-    text-align: center;
-    padding: 20px;
-    margin-top: 40px;
-}
-
-footer p {
-    margin: 0;
-}
-
-
-/* Fenêtre du carrousel */
-.fenetre-carrousel {
-    flex: 1;
-    min-width: 0;
-    overflow: hidden;
-}
-
-/* Images du carrousel */
-.images {
-    display: flex;
-    justify-content: flex-start;
-    width: max-content;
-    gap: 15px;
-    transition: transform 0.4s;
-    overflow: visible;
-}
-
-.images img {
-    flex-shrink: 0;
-}
-
-/* Zone des filtres */
+/* Filtres des jeux */
 .filtres-jeux {
     display: flex;
     flex-wrap: wrap;
@@ -308,81 +339,25 @@ footer p {
     background-color: #E2231A;
 }
 
-/* =================================
-   NOUVEAU MENU DE NAVIGATION
-================================= */
+/* =========================================
+   PIED DE PAGE
+========================================= */
 
-.menu {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-}
-
-/* Logo Roblox */
-.logo {
+footer {
+    background-color: #191919;
     color: white;
-    text-decoration: none;
-    font-size: 25px;
-    font-weight: bold;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
 }
 
-/* Liens des pages */
-.menu ul {
-    display: flex;
-    align-items: center;
-    gap: 25px;
+footer p {
+    margin: 0;
 }
 
-/* Boutons du menu */
-.outils {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-}
-
-.outils button {
-    background-color: white;
-    color: #191919;
-    border: none;
-    padding: 8px 12px;
-    border-radius: 5px;
-    cursor: pointer;
-    font-weight: bold;
-}
-
-.outils button:hover {
-    background-color: #E2231A;
-    color: white;
-}
-
-/* =================================
-   TAILLE DU TEXTE
-================================= */
-
-body {
-    --taille-texte: 1;
-}
-
-p, li, article, .menu a {
-    font-size: calc(16px * var(--taille-texte));
-}
-
-h1 {
-    font-size: calc(36px * var(--taille-texte));
-}
-
-h2 {
-    font-size: calc(25px * var(--taille-texte));
-}
-
-h3 {
-    font-size: calc(20px * var(--taille-texte));
-}
-
-/* =================================
+/* =========================================
    MODE SOMBRE
-================================= */
+========================================= */
 
 body.mode-sombre {
     background-color: #191919;
@@ -411,35 +386,38 @@ body.mode-sombre main a {
     color: #FF5555;
 }
 
-/* Logo et texte */
-.logo {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    text-decoration: none;
-    color: white;
-    font-size: 23px;
-    font-weight: bold;
+/* =========================================
+   ADAPTATION AUX TABLETTES
+========================================= */
+
+@media screen and (max-width: 900px) {
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .menu ul {
+        gap: 15px;
+    }
 }
 
-/* Image arrondie */
-.logo img {
-    width: 42px;
-    height: 42px;
-    object-fit: cover;
-    border-radius: 50%;
-}
-
-/* =================================
-   10. ADAPTATION AUX TELEPHONES
-================================= */
+/* =========================================
+   ADAPTATION AUX TELEPHONES
+========================================= */
 
 @media screen and (max-width: 600px) {
 
     /* Menu */
-    .menu ul {
+    .menu {
+        flex-direction: column;
         gap: 15px;
+    }
+
+    .menu ul {
         flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
     }
 
     .menu a {
@@ -447,6 +425,10 @@ body.mode-sombre main a {
     }
 
     /* En-tête */
+    header {
+        padding: 35px 15px;
+    }
+
     header h1 {
         font-size: 27px;
     }
@@ -461,42 +443,27 @@ body.mode-sombre main a {
     }
 
     /* Carrousel */
-    .images img {
-        width: 180px;
-        height: 230px;
+    .carrousel {
+        gap: 8px;
+    }
+
+    .fenetre-carrousel {
+        width: 400px;
+        max-width: 75%;
     }
 
     .fleche {
-        padding: 8px 12px;
+        padding: 8px 10px;
+        font-size: 16px;
     }
 
-    @media screen and (max-width: 600px) {
-
-    .images img {
-        width: 180px;
-        height: 230px;
-    }
+    /* Images Robux */
+    .etapes img {
+        max-width: 100%;
     }
 
-    /* =================================
-   ADAPTATION DU MENU AU TELEPHONE
-================================= */
-
-@media screen and (max-width: 750px) {
-
-    .menu {
-        flex-direction: column;
-        gap: 15px;
-    }
-
-    .menu ul {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px;
-    }
-
+    /* Boutons du menu */
     .outils {
         justify-content: center;
-    }
     }
 }
