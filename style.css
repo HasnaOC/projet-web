@@ -1,357 +1,358 @@
-/* ============================================================
-   GUIDE ROBLOX — feuille de style commune aux 3 pages
-   ============================================================ */
+/* =================================
+   1. STYLE GENERAL DU SITE
+================================= */
 
-/* ===== 1. Réglages généraux ===== */
-
+/* Enlever les marges par défaut */
 * {
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
+/* Style général */
 body {
-  margin: 0;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  background: #f2f4f5;
-  color: #1b1b1f;
-  line-height: 1.65;
+    font-family: Arial, sans-serif;
+    background-color: #F2F2F2;
+    color: #191919;
+    line-height: 1.6;
 }
 
-a {
-  color: #e2231a;
-  text-decoration: none;
-}
-
-a:hover {
-  text-decoration: underline;
-}
-
-img {
-  max-width: 100%;
-  display: block;
-}
-
-
-/* ===== 2. Menu de navigation ===== */
+/* =================================
+   2. MENU DE NAVIGATION
+================================= */
 
 .menu {
-  background: #1b1b1f;
-  position: sticky;
-  top: 0;
-  z-index: 10;
+    background-color: #191919;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
 .menu ul {
-  list-style: none;
-  margin: 0 auto;
-  padding: 0 20px;
-  max-width: 1000px;
-  display: flex;
-  gap: 8px;
-  height: 60px;
-  align-items: center;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
 }
 
 .menu a {
-  display: block;
-  padding: 8px 16px;
-  border-radius: 6px;
-  color: #d8dce0;
-  font-weight: 500;
-  font-size: 0.95rem;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
 }
 
+/* Changement de couleur au survol */
 .menu a:hover {
-  background: #2e2e35;
-  color: #ffffff;
-  text-decoration: none;
+    color: #E2231A;
 }
 
+/* Page actuellement sélectionnée */
 .menu a.actif {
-  background: #e2231a;
-  color: #ffffff;
+    color: #E2231A;
 }
 
-
-/* ===== 3. Bandeau de titre ===== */
+/* =================================
+   3. EN-TETE DES PAGES
+================================= */
 
 header {
-  background: #ffffff;
-  border-bottom: 1px solid #e0e3e6;
-  padding: 48px 20px;
-  text-align: center;
+    background-color: #E2231A;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
 }
 
 header h1 {
-  margin: 0 0 10px;
-  font-size: 2.1rem;
-  font-weight: 800;
-  letter-spacing: -0.02em;
+    font-size: 36px;
+    margin-bottom: 15px;
 }
 
 header p {
-  margin: 0 auto;
-  max-width: 620px;
-  color: #5c6470;
-  font-size: 1.02rem;
+    font-size: 17px;
+    max-width: 800px;
+    margin: auto;
 }
 
-
-/* ===== 4. Conteneur principal ===== */
+/* =================================
+   4. CONTENU PRINCIPAL
+================================= */
 
 main {
-  max-width: 1000px;
-  margin: 0 auto;
-  padding: 32px 20px 64px;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
 }
 
+/* Sections */
 main section {
-  background: #ffffff;
-  border: 1px solid #e0e3e6;
-  border-radius: 10px;
-  padding: 28px;
-  margin-bottom: 20px;
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
 }
 
-main section h2 {
-  margin: 0 0 12px;
-  font-size: 1.45rem;
-  font-weight: 700;
+/* Titres des sections */
+h2 {
+    color: #E2231A;
+    margin-bottom: 15px;
+    font-size: 25px;
 }
 
-main section > p {
-  margin: 0 0 20px;
-  color: #4a515b;
+/* Sous-titres */
+h3 {
+    color: #191919;
+    margin-bottom: 10px;
 }
 
-main section p {
-  margin: 0 0 14px;
+/* Paragraphes */
+p {
+    margin-bottom: 15px;
 }
 
-main section p:last-child {
-  margin-bottom: 0;
+/* Liens dans le contenu */
+main a {
+    color: #E2231A;
+    font-weight: bold;
 }
 
-
-/* ===== 5. Listes numérotées (accueil) ===== */
+/* =================================
+   5. LISTES
+================================= */
 
 .liste-simple {
-  margin: 0 0 20px;
-  padding-left: 22px;
-  color: #4a515b;
+    padding-left: 25px;
+    margin-bottom: 15px;
 }
 
 .liste-simple li {
-  margin-bottom: 8px;
+    margin-bottom: 8px;
 }
 
-.liste-simple strong {
-  color: #1b1b1f;
+/* =================================
+   6. IMAGES ET VIDEOS
+================================= */
+
+main img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 6px;
 }
 
-
-/* ===== 6. Vidéo intégrée (accueil) ===== */
-
+/* Vidéo YouTube */
 .video {
-  position: relative;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  margin: 20px 0;
-  border-radius: 10px;
-  overflow: hidden;
-  background: #000;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
 }
 
 .video iframe {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  border: 0;
+    width: 100%;
+    max-width: 650px;
+    aspect-ratio: 16 / 9;
+    border: none;
+    border-radius: 8px;
 }
 
+/* =================================
+   7. PAGE SKINS ET ROBUX
+================================= */
 
-/* ===== 7. Carrousel de skins (page skins) ===== */
-
-.galerie {
-  text-align: center;
-}
-
-.galerie h2 {
-  margin-bottom: 24px;
-}
-
+/* Zone du carrousel */
 .carrousel {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    overflow: hidden;
 }
 
-/* le cadre qui contient les images */
+/* Images du carrousel */
 .images {
-  width: 400px;
-  aspect-ratio: 2 / 3;
-  overflow: hidden;
-  border-radius: 10px;
-  background: #f2f4f5;
-  border: 1px solid #e0e3e6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    overflow: hidden;
 }
 
+/* Images des styles */
 .images img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain; /* image entière, jamais coupée */
+    width: 220px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
 }
 
-/* les flèches */
+/* Flèches du carrousel */
 .fleche {
-  width: 46px;
-  height: 46px;
-  border-radius: 50%;
-  border: 1px solid #e0e3e6;
-  background: #ffffff;
-  color: #1b1b1f;
-  font-size: 1rem;
-  cursor: pointer;
-  transition: background 0.2s, color 0.2s;
+    background-color: #191919;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    font-size: 20px;
+    border-radius: 6px;
+    cursor: pointer;
 }
 
 .fleche:hover {
-  background: #e2231a;
-  border-color: #e2231a;
-  color: #ffffff;
+    background-color: #E2231A;
 }
 
+/* Compteur des images */
 .compteur {
-  margin: 18px 0 0;
-  color: #5c6470;
-  font-size: 0.9rem;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 15px;
 }
 
-
-/* ===== 8. Étapes d'achat des Robux (page skins) ===== */
-
-.achat-robux > p {
-  margin-bottom: 24px;
+/* Partie achat des Robux */
+.achat-robux {
+    margin-top: 25px;
 }
 
+/* Etapes d'achat */
 .etapes {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-}
-
-/* chaque étape : texte à gauche, image à droite */
-.etapes > div {
-  display: grid;
-  grid-template-columns: 1fr 300px;
-  gap: 24px;
-  align-items: center;
-  background: #f7f8f9;
-  border: 1px solid #e0e3e6;
-  border-radius: 10px;
-  padding: 20px;
-}
-
-.etapes h3 {
-  margin: 0 0 8px;
-  font-size: 1.05rem;
-}
-
-.etapes p {
-  margin: 0;
-  color: #4a515b;
-  font-size: 0.94rem;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
 }
 
 .etapes img {
-  width: 100%;
-  aspect-ratio: 3 / 2;
-  object-fit: contain; /* capture entière, jamais coupée */
-  background: #ffffff;
-  border-radius: 8px;
-  border: 1px solid #e0e3e6;
+    max-width: 350px;
+    margin: 10px auto;
 }
 
+/* =================================
+   8. PAGE JEUX
+================================= */
 
-/* ===== 9. Les jeux (page jeux) ===== */
-
-main article {
-  display: grid;
-  grid-template-columns: 260px 1fr;
-  gap: 20px;
-  align-items: start;
-  padding: 20px 0;
-  border-top: 1px solid #e0e3e6;
+/* Articles des jeux */
+article {
+    background-color: #F2F2F2;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 8px;
 }
 
-main article img {
-  width: 100%;
-  aspect-ratio: 3 / 2;
-  object-fit: contain; /* capture entière, jamais coupée */
-  background: #f2f4f5;
-  border-radius: 8px;
-  border: 1px solid #e0e3e6;
+/* Images des jeux */
+article img {
+    width: 100%;
+    max-width: 250px;
+    margin-bottom: 10px;
 }
 
-main article h3 {
-  margin: 0 0 6px;
-  font-size: 1.08rem;
-}
-
-main article p {
-  margin: 0;
-  color: #4a515b;
-  font-size: 0.94rem;
-}
-
-
-/* ===== 10. Pied de page ===== */
+/* =================================
+   9. PIED DE PAGE
+================================= */
 
 footer {
-  background: #1b1b1f;
-  color: #9aa1ab;
-  text-align: center;
-  padding: 28px 20px;
-  font-size: 0.85rem;
+    background-color: #191919;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
 }
 
 footer p {
-  margin: 0;
+    margin: 0;
 }
 
 
-/* ===== 11. Mobile ===== */
+/* Fenêtre du carrousel */
+.fenetre-carrousel {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+}
 
-@media (max-width: 700px) {
+/* Images du carrousel */
+.images {
+    display: flex;
+    justify-content: flex-start;
+    width: max-content;
+    gap: 15px;
+    transition: transform 0.4s;
+    overflow: visible;
+}
 
-  header {
-    padding: 32px 20px;
-  }
+.images img {
+    flex-shrink: 0;
+}
 
-  header h1 {
-    font-size: 1.6rem;
-  }
+/* Zone des filtres */
+.filtres-jeux {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
 
-  main section {
-    padding: 20px;
-  }
+/* Boutons des genres */
+.filtres-jeux button {
+    background-color: #191919;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
 
-  main article {
-    grid-template-columns: 1fr;
-  }
+/* Survol et genre sélectionné */
+.filtres-jeux button:hover,
+.filtres-jeux button.filtre-actif {
+    background-color: #E2231A;
+}
 
-  .etapes > div {
-    grid-template-columns: 1fr;
-  }
+/* =================================
+   10. ADAPTATION AUX TELEPHONES
+================================= */
 
-  .images {
-    width: 240px;
-  }
+@media screen and (max-width: 600px) {
 
-  .fleche {
-    width: 38px;
-    height: 38px;
-  }
+    /* Menu */
+    .menu ul {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+
+    /* En-tête */
+    header h1 {
+        font-size: 27px;
+    }
+
+    /* Contenu */
+    main {
+        padding: 10px;
+    }
+
+    main section {
+        padding: 15px;
+    }
+
+    /* Carrousel */
+    .images img {
+        width: 180px;
+        height: 230px;
+    }
+
+    .fleche {
+        padding: 8px 12px;
+    }
+
+    @media screen and (max-width: 600px) {
+
+    .images img {
+        width: 180px;
+        height: 230px;
+    }
+}
 }
