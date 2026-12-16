@@ -192,3 +192,90 @@ if (genres.length > 0) {
     const premiereSection = genres[0].section;
     premiereSection.parentNode.insertBefore(filtres, premiereSection);
 }
+
+/* =================================
+   3. MODE SOMBRE ET MODE CLAIR
+================================= */
+
+// Récupérer le bouton du mode
+const boutonTheme = document.getElementById("theme");
+
+// Vérifier si un mode était déjà enregistré
+let modeSombre = localStorage.getItem("modeSombre");
+
+// Activer le mode enregistré
+if (modeSombre === "oui") {
+    document.body.classList.add("mode-sombre");
+}
+
+// Changer le mode quand on clique
+if (boutonTheme) {
+
+    // Afficher le bon symbole
+    boutonTheme.textContent = modeSombre === "oui" ? "☀" : "☾";
+
+    boutonTheme.addEventListener("click", function () {
+
+        document.body.classList.toggle("mode-sombre");
+
+        // Vérifier le mode actuel
+        if (document.body.classList.contains("mode-sombre")) {
+            localStorage.setItem("modeSombre", "oui");
+            boutonTheme.textContent = "☀";
+        } else {
+            localStorage.setItem("modeSombre", "non");
+            boutonTheme.textContent = "☾";
+        }
+    });
+}
+
+
+/* =================================
+   4. CHANGER LA TAILLE DU TEXTE
+================================= */
+
+// Récupérer les boutons
+const boutonPlus = document.getElementById("augmenter");
+const boutonMoins = document.getElementById("diminuer");
+
+// Récupérer la taille enregistrée
+let tailleTexte = Number(localStorage.getItem("tailleTexte")) || 1;
+
+// Fonction pour appliquer la taille
+function appliquerTaille() {
+
+    document.body.style.setProperty(
+        "--taille-texte",
+        tailleTexte
+    );
+
+    // Enregistrer la taille choisie
+    localStorage.setItem("tailleTexte", tailleTexte);
+}
+
+// Appliquer la taille au chargement
+appliquerTaille();
+
+// Augmenter la taille du texte
+if (boutonPlus) {
+
+    boutonPlus.addEventListener("click", function () {
+
+        if (tailleTexte < 1.4) {
+            tailleTexte += 0.1;
+            appliquerTaille();
+        }
+    });
+}
+
+// Diminuer la taille du texte
+if (boutonMoins) {
+
+    boutonMoins.addEventListener("click", function () {
+
+        if (tailleTexte > 0.8) {
+            tailleTexte -= 0.1;
+            appliquerTaille();
+        }
+    });
+}

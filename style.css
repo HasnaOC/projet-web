@@ -309,6 +309,128 @@ footer p {
 }
 
 /* =================================
+   NOUVEAU MENU DE NAVIGATION
+================================= */
+
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* Logo Roblox */
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+/* Liens des pages */
+.menu ul {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+/* Boutons du menu */
+.outils {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.outils button {
+    background-color: white;
+    color: #191919;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.outils button:hover {
+    background-color: #E2231A;
+    color: white;
+}
+
+/* =================================
+   TAILLE DU TEXTE
+================================= */
+
+body {
+    --taille-texte: 1;
+}
+
+p, li, article, .menu a {
+    font-size: calc(16px * var(--taille-texte));
+}
+
+h1 {
+    font-size: calc(36px * var(--taille-texte));
+}
+
+h2 {
+    font-size: calc(25px * var(--taille-texte));
+}
+
+h3 {
+    font-size: calc(20px * var(--taille-texte));
+}
+
+/* =================================
+   MODE SOMBRE
+================================= */
+
+body.mode-sombre {
+    background-color: #191919;
+    color: white;
+}
+
+body.mode-sombre main section {
+    background-color: #292929;
+    color: white;
+}
+
+body.mode-sombre article {
+    background-color: #383838;
+    color: white;
+}
+
+body.mode-sombre h2 {
+    color: #E2231A;
+}
+
+body.mode-sombre h3 {
+    color: white;
+}
+
+body.mode-sombre main a {
+    color: #FF5555;
+}
+
+/* Logo et texte */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+/* Image arrondie */
+.logo img {
+    width: 42px;
+    height: 42px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* =================================
    10. ADAPTATION AUX TELEPHONES
 ================================= */
 
@@ -354,5 +476,27 @@ footer p {
         width: 180px;
         height: 230px;
     }
-}
+    }
+
+    /* =================================
+   ADAPTATION DU MENU AU TELEPHONE
+================================= */
+
+@media screen and (max-width: 750px) {
+
+    .menu {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .menu ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .outils {
+        justify-content: center;
+    }
+    }
 }
