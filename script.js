@@ -231,3 +231,42 @@ if (boutonMoins) {
         }
     });
 }
+
+/* =================================
+TRADUCTION FRANCAIS / ANGLAIS
+================================= */
+
+const boutonLangue = document.getElementById("langue");
+
+if (boutonLangue) {
+
+    let langueActuelle = localStorage.getItem("langue") || "fr";
+
+    function traduirePage() {
+
+        const textes = document.querySelectorAll("[data-fr][data-en]");
+
+        textes.forEach(function(element) {
+
+            element.textContent = element.getAttribute("data-" + langueActuelle);
+
+        });
+
+        boutonLangue.textContent = langueActuelle === "fr" ? "EN" : "FR";
+
+        document.documentElement.lang = langueActuelle;
+
+    }
+
+    boutonLangue.addEventListener("click", function() {
+
+        langueActuelle = langueActuelle === "fr" ? "en" : "fr";
+
+        localStorage.setItem("langue", langueActuelle);
+
+        traduirePage();
+
+    });
+
+    traduirePage();
+}

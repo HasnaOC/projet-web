@@ -1,110 +1,177 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Guide roblox pour les débutants</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guide Roblox pour les débutants</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
 </head>
+
 <body>
-    <nav class="menu">
 
-    <div>
-      <a href="index.html" class="logo">
-        <img src="img/robloxlogo.png" alt="Logo Roblox">
-        <span>ROBLOX GUIDE</span>
-      </a>
-        <button id="langue" type="button">EN</button>
-    </div>
+<nav class="menu">
 
-    <ul>
-        <li><a href="index.html">Accueil</a></li>
-        <li><a href="skin_robux.html" class="actif">Skins et Robux</a></li>
-        <li><a href="jeux.html">Jeux</a></li>
-    </ul>
+<div class="identite">
+<a href="index.html" class="logo">
+<img src="img/robloxlogo.png" alt="Logo Roblox">
+<span>ROBLOX GUIDE</span>
+</a>
+<button id="langue" type="button">EN</button>
+</div>
 
-    <div class="outils">
-        <button id="theme" type="button">☾</button>
-        <button id="diminuer" type="button">A−</button>
-        <button id="augmenter" type="button">A+</button>
-    </div>
+<ul>
+<li><a href="index.html" data-fr="Accueil" data-en="Home">Accueil</a></li>
+<li><a href="skin_robux.html" class="actif" data-fr="Skins et Robux" data-en="Avatars and Robux">Skins et Robux</a></li>
+<li><a href="jeux.html" data-fr="Jeux" data-en="Games">Jeux</a></li>
+</ul>
 
-    </nav>
+<div class="outils">
+<button id="theme" type="button">☾</button>
+<button id="diminuer" type="button">A−</button>
+<button id="augmenter" type="button">A+</button>
+</div>
 
-    <header>
-    <h1>Choisir un style et acheter des robux</h1>
-    <p>Si tu veux avoir l'air cool, choisis un style qui te convient et amuse-toi à en créer plein d'autres !</p>
-    </header>
-<main>    
-  <section>
-    <div class="carrousel">
-      <button class="fleche precedent" aria-label="Style précédent">&#10094;</button>
+</nav>
 
-      <div class="images">
-        <img src="img/baddie.png" alt="baddie" height="600" width="400">
-        <img src="img/barbie.png" alt="barbie" height="600" width="400">
-        <img src="img/cosplay.png" alt="cosplay" height="600" width="400">
-        <img src="img/cottagecore.png" alt="cottagecore" height="600" width="400">
-        <img src="img/cutecore.png" alt="cutecore" height="600" width="400">
-        <img src="img/cyberpunk.png" alt="cyberpunk" height="600" width="400">
-        <img src="img/decora.png" alt="decora" height="600" width="400">
-        <img src="img/expensive.png" alt="expensive" height="600" width="400">
-        <img src="img/free.png" alt="free" height="600" width="400">
-        <img src="img/gore.png" alt="gore" height="600" width="400">
-        <img src="img/gothemo.png" alt="goth/emo" height="600" width="400">
-        <img src="img/gyaru.png" alt="gyaru" height="600" width="400">
-        <img src="img/heiseiretro.png" alt="heiseiretro" height="600" width="400">
-        <img src="img/igary.png" alt="igary" height="600" width="400">
-        <img src="img/military.png" alt="military" height="600" width="400">
-        <img src="img/mythical.png" alt="mythical" height="600" width="400">
-        <img src="img/old.png" alt="old" height="600" width="400">
-        <img src="img/preppy.png" alt="preppy" height="600" width="400">
-        <img src="img/rococo.png" alt="rococo" height="600" width="400">
-        <img src="img/scene.png" alt="scene" height="600" width="400">
-        <img src="img/silly.png" alt="silly" height="600" width="400">
-        <img src="img/simple.png" alt="simple" height="600" width="400">
-        <img src="img/tropical.png" alt="tropical" height="600" width="400">
-        <img src="img/webcore.png" alt="webcore" height="600" width="400">
-      </div>
 
-      <button class="fleche suivant" aria-label="Style suivant">&#10095;</button>
-    </div>
+<header>
+<h1 data-fr="Choisir un style et acheter des Robux"
+data-en="Choose a Style and Buy Robux">
+Choisir un style et acheter des robux
+</h1>
 
-    <p class="compteur"><span id="numero">1</span> / <span id="total">24</span></p>
-  </section>
+<p data-fr="Si tu veux avoir l'air cool, choisis un style qui te convient et amuse-toi à en créer plein d'autres !"
+data-en="If you want to look cool, choose a style that suits you and have fun creating many more!">
+Si tu veux avoir l'air cool, choisis un style qui te convient et amuse-toi à en créer plein d'autres !
+</p>
+</header>
 
-  <section class="achat-robux">
-    <h2>Comment acheter des Robux</h2>
-    <p>Les Robux sont la monnaie de Roblox. Ils servent à acheter des vêtements, des accessoires et des avantages dans les jeux.</p>
 
-    <div class="etapes">
+<main>
 
-        <div>
-          <h3>1. Acheter des Robux</h3>
-          <p>Sur le site ou dans l'application, le bouton d'achat des Robux ouvre la boutique. Choisis une quantité, vérifie le prix affiché, puis valide le paiement.</p>
-        </div>
-            <img src="img/robuxpackage.png" alt="Bouton d'achat de Robux sur Roblox" height="400" width="600">
+<section>
 
-        <div>
-          <h3>2. Roblox Plus</h3>
-          <p>L'abonnement ajoute des Robux chaque mois et quelques avantages. Il se renouvelle automatiquement : il faut le résoudre manuellement depuis les paramètres du compte si on ne veut pas le garder.</p>
-        </div>
-          <img src="img/robloxplus.png" alt="Page d'abonnement Roblox Plus" height="400" width="600">
+<div class="carrousel">
 
-        <div>
-          <h3>3. Cartes cadeaux</h3>
-          <p>Une carte cadeau s'achète en ligne ou en magasin, puis se convertit en Robux sur le compte. Elle peut aussi s'offrir à quelqu'un d'autre : c'est le moyen le plus simple de payer pour un ami sans passer par sa carte bancaire.</p>
-        </div>
-        <img src="img/cartecadeau.png" alt="Achat et envoi de cartes cadeaux Roblox" height="400" width="600">
-    </div>
+<button class="fleche precedent" aria-label="Style précédent">&#10094;</button>
 
-  </section>
+<div class="images">
+<img src="img/baddie.png" alt="baddie" height="600" width="400">
+<img src="img/barbie.png" alt="barbie" height="600" width="400">
+<img src="img/cosplay.png" alt="cosplay" height="600" width="400">
+<img src="img/cottagecore.png" alt="cottagecore" height="600" width="400">
+<img src="img/cutecore.png" alt="cutecore" height="600" width="400">
+<img src="img/cyberpunk.png" alt="cyberpunk" height="600" width="400">
+<img src="img/decora.png" alt="decora" height="600" width="400">
+<img src="img/expensive.png" alt="expensive" height="600" width="400">
+<img src="img/free.png" alt="free" height="600" width="400">
+<img src="img/gore.png" alt="gore" height="600" width="400">
+<img src="img/gothemo.png" alt="goth/emo" height="600" width="400">
+<img src="img/gyaru.png" alt="gyaru" height="600" width="400">
+<img src="img/heiseiretro.png" alt="heiseiretro" height="600" width="400">
+<img src="img/igary.png" alt="igary" height="600" width="400">
+<img src="img/military.png" alt="military" height="600" width="400">
+<img src="img/mythical.png" alt="mythical" height="600" width="400">
+<img src="img/old.png" alt="old" height="600" width="400">
+<img src="img/preppy.png" alt="preppy" height="600" width="400">
+<img src="img/rococo.png" alt="rococo" height="600" width="400">
+<img src="img/scene.png" alt="scene" height="600" width="400">
+<img src="img/silly.png" alt="silly" height="600" width="400">
+<img src="img/simple.png" alt="simple" height="600" width="400">
+<img src="img/tropical.png" alt="tropical" height="600" width="400">
+<img src="img/webcore.png" alt="webcore" height="600" width="400">
+</div>
+
+<button class="fleche suivant" aria-label="Style suivant">&#10095;</button>
+
+</div>
+
+<p class="compteur">
+<span id="numero">1</span> / <span id="total">24</span>
+</p>
+
+</section>
+
+
+<section class="achat-robux">
+
+<h2 data-fr="Comment acheter des Robux"
+data-en="How to Buy Robux">
+Comment acheter des Robux
+</h2>
+
+<p data-fr="Les Robux sont la monnaie de Roblox. Ils servent à acheter des vêtements, des accessoires et des avantages dans les jeux."
+data-en="Robux are the currency used on Roblox. They can be used to buy clothes, accessories and in-game benefits.">
+Les Robux sont la monnaie de Roblox. Ils servent à acheter des vêtements, des accessoires et des avantages dans les jeux.
+</p>
+
+
+<div class="etapes">
+
+<div>
+
+<h3 data-fr="1. Acheter des Robux"
+data-en="1. Buying Robux">
+1. Acheter des Robux
+</h3>
+
+<p data-fr="Sur le site ou dans l'application, le bouton d'achat des Robux ouvre la boutique. Choisis une quantité, vérifie le prix affiché, puis valide le paiement."
+data-en="On the website or in the application, the Robux purchase button opens the shop. Choose an amount, check the displayed price, then confirm the payment.">
+Sur le site ou dans l'application, le bouton d'achat des Robux ouvre la boutique. Choisis une quantité, vérifie le prix affiché, puis valide le paiement.
+</p>
+
+</div>
+
+<img src="img/robuxpackage.png" alt="Bouton d'achat de Robux sur Roblox" height="400" width="600">
+
+
+<div>
+
+<h3 data-fr="2. Roblox Plus"
+data-en="2. Roblox Plus">
+2. Roblox Plus
+</h3>
+
+<p data-fr="L'abonnement ajoute des Robux chaque mois et quelques avantages. Il se renouvelle automatiquement : il faut le résilier manuellement depuis les paramètres du compte si on ne veut pas le garder."
+data-en="The subscription provides Robux every month and a few benefits. It renews automatically: you must cancel it manually in your account settings if you no longer want it.">
+L'abonnement ajoute des Robux chaque mois et quelques avantages. Il se renouvelle automatiquement : il faut le résoudre manuellement depuis les paramètres du compte si on ne veut pas le garder.
+</p>
+
+</div>
+
+<img src="img/robloxplus.png" alt="Page d'abonnement Roblox Plus" height="400" width="600">
+
+
+<div>
+
+<h3 data-fr="3. Cartes cadeaux"
+data-en="3. Gift Cards">
+3. Cartes cadeaux
+</h3>
+
+<p data-fr="Une carte cadeau s'achète en ligne ou en magasin, puis se convertit en Robux sur le compte. Elle peut aussi s'offrir à quelqu'un d'autre : c'est le moyen le plus simple de payer pour un ami sans passer par sa carte bancaire."
+data-en="A gift card can be bought online or in a shop, then redeemed on your account for Robux. It can also be given to someone else: this is a simple way to pay for a friend without using their bank card.">
+Une carte cadeau s'achète en ligne ou en magasin, puis se convertit en Robux sur le compte. Elle peut aussi s'offrir à quelqu'un d'autre : c'est le moyen le plus simple de payer pour un ami sans passer par sa carte bancaire.
+</p>
+
+</div>
+
+<img src="img/cartecadeau.png" alt="Achat et envoi de cartes cadeaux Roblox" height="400" width="600">
+
+</div>
+
+</section>
+
 </main>
 
-  <footer>
-    <p>Guide réalisé pour les nouveaux joueurs de Roblox.</p>
-  </footer>
+
+<footer>
+<p data-fr="Guide réalisé pour les nouveaux joueurs de Roblox."
+data-en="A guide created for new Roblox players.">
+Guide réalisé pour les nouveaux joueurs de Roblox.
+</p>
+</footer>
 
 </body>
 </html>
