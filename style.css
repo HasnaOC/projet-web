@@ -1,24 +1,23 @@
 /* ============================================================
    GUIDE ROBLOX — feuille de style commune aux 3 pages
-   Couleurs : gris foncé Roblox, blanc des cartes, rouge du logo
    ============================================================ */
 
 /* ===== 1. Réglages généraux ===== */
 
 * {
-  box-sizing: border-box; /* les marges ne s'ajoutent pas à la largeur */
+  box-sizing: border-box;
 }
 
 body {
   margin: 0;
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  background: #f2f4f5; /* gris très clair, comme l'interface Roblox */
-  color: #1b1b1f; /* gris presque noir pour le texte */
+  background: #f2f4f5;
+  color: #1b1b1f;
   line-height: 1.65;
 }
 
 a {
-  color: #e2231a; /* rouge Roblox */
+  color: #e2231a;
   text-decoration: none;
 }
 
@@ -27,7 +26,7 @@ a:hover {
 }
 
 img {
-  max-width: 100%; /* aucune image ne dépasse son cadre */
+  max-width: 100%;
   display: block;
 }
 
@@ -35,18 +34,18 @@ img {
 /* ===== 2. Menu de navigation ===== */
 
 .menu {
-  background: #1b1b1f; /* barre sombre en haut */
-  position: sticky; /* reste collée en haut au défilement */
+  background: #1b1b1f;
+  position: sticky;
   top: 0;
   z-index: 10;
 }
 
 .menu ul {
-  list-style: none; /* pas de puces */
+  list-style: none;
   margin: 0 auto;
   padding: 0 20px;
   max-width: 1000px;
-  display: flex; /* les liens côte à côte */
+  display: flex;
   gap: 8px;
   height: 60px;
   align-items: center;
@@ -56,7 +55,7 @@ img {
   display: block;
   padding: 8px 16px;
   border-radius: 6px;
-  color: #d8dce0; /* gris clair sur fond sombre */
+  color: #d8dce0;
   font-weight: 500;
   font-size: 0.95rem;
 }
@@ -105,7 +104,6 @@ main {
   padding: 32px 20px 64px;
 }
 
-/* chaque <section> devient une carte blanche */
 main section {
   background: #ffffff;
   border: 1px solid #e0e3e6;
@@ -120,7 +118,6 @@ main section h2 {
   font-weight: 700;
 }
 
-/* le paragraphe d'intro de chaque section */
 main section > p {
   margin: 0 0 20px;
   color: #4a515b;
@@ -157,7 +154,7 @@ main section p:last-child {
 .video {
   position: relative;
   width: 100%;
-  aspect-ratio: 16 / 9; /* garde les proportions même sur mobile */
+  aspect-ratio: 16 / 9;
   margin: 20px 0;
   border-radius: 10px;
   overflow: hidden;
@@ -193,8 +190,8 @@ main section p:last-child {
 
 /* le cadre qui contient les images */
 .images {
-  width: 320px;
-  aspect-ratio: 2 / 3; /* portrait, comme tes images 400x600 */
+  width: 400px;
+  aspect-ratio: 2 / 3;
   overflow: hidden;
   border-radius: 10px;
   background: #f2f4f5;
@@ -204,7 +201,7 @@ main section p:last-child {
 .images img {
   width: 100%;
   height: 100%;
-  object-fit: cover; /* remplit le cadre sans déformer */
+  object-fit: contain; /* image entière, jamais coupée */
 }
 
 /* les flèches */
@@ -241,7 +238,7 @@ main section p:last-child {
 
 .etapes {
   display: flex;
-  flex-direction: column; /* les étapes les unes sous les autres */
+  flex-direction: column;
   gap: 20px;
 }
 
@@ -270,8 +267,9 @@ main section p:last-child {
 
 .etapes img {
   width: 100%;
-  aspect-ratio: 3 / 2; /* paysage, comme tes captures 600x400 */
-  object-fit: cover;
+  aspect-ratio: 3 / 2;
+  object-fit: contain; /* capture entière, jamais coupée */
+  background: #ffffff;
   border-radius: 8px;
   border: 1px solid #e0e3e6;
 }
@@ -279,7 +277,6 @@ main section p:last-child {
 
 /* ===== 9. Les jeux (page jeux) ===== */
 
-/* chaque fiche de jeu : image à gauche, texte à droite */
 main article {
   display: grid;
   grid-template-columns: 260px 1fr;
@@ -292,7 +289,8 @@ main article {
 main article img {
   width: 100%;
   aspect-ratio: 3 / 2;
-  object-fit: cover;
+  object-fit: contain; /* capture entière, jamais coupée */
+  background: #f2f4f5;
   border-radius: 8px;
   border: 1px solid #e0e3e6;
 }
@@ -340,17 +338,14 @@ footer p {
     padding: 20px;
   }
 
-  /* les fiches de jeu passent en une seule colonne */
   main article {
     grid-template-columns: 1fr;
   }
 
-  /* les étapes d'achat aussi */
   .etapes > div {
     grid-template-columns: 1fr;
   }
 
-  /* le carrousel rétrécit */
   .images {
     width: 240px;
   }
