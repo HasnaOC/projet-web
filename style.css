@@ -1,236 +1,246 @@
+
 /* =========================================
    STYLE GENERAL DU SITE
 ========================================= */
 
 /* Enlever les marges par défaut */
+/* Le sélecteur * sélectionne absolument tous les éléments HTML. */
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+    margin: 0; /* Supprime les marges extérieures par défaut. */
+    padding: 0; /* Supprime les espacements intérieurs par défaut. */
+    box-sizing: border-box; /* Inclut les bordures et les espacements dans les dimensions des éléments. */
 }
 
 /* Style général */
+/* body correspond au contenu visible de la page web. */
 body {
-    font-family: Arial, sans-serif;
-    background-color: #F2F2F2;
-    color: #191919;
-    line-height: 1.6;
-    --taille-texte: 1;
+    font-family: Arial, sans-serif; /* Définit la police d'écriture utilisée sur le site. */
+    background-color: #F2F2F2; /* Définit la couleur de fond générale. */
+    color: #191919; /* Définit la couleur du texte. */
+    line-height: 1.6; /* Définit l'espace vertical entre les lignes de texte. */
+    --taille-texte: 1; /* Crée une variable CSS qui contrôle la taille générale du texte. */
 }
 
 /* =========================================
    MENU DE NAVIGATION
 ========================================= */
 
+/* Le menu de navigation est la barre située en haut du site. */
 .menu {
-    background-color: #191919;
-    padding: 15px;
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 15px;
+    background-color: #191919; /* Donne une couleur de fond noire au menu. */
+    padding: 15px; /* Ajoute un espace intérieur autour des éléments. */
+    position: sticky; /* Permet au menu de rester visible pendant le défilement. */
+    top: 0; /* Colle le menu en haut de la fenêtre lorsqu'il devient fixe. */
+    z-index: 100; /* Place le menu devant les autres éléments qui pourraient le recouvrir. */
+    display: flex; /* Active Flexbox pour organiser les éléments du menu. */
+    align-items: center; /* Aligne les éléments verticalement au centre. */
+    justify-content: space-between; /* Répartit les éléments avec de l'espace entre eux. */
+    gap: 15px; /* Définit un espace entre les éléments du menu. */
 }
 
 /* Regroupement du logo et du bouton EN */
 .identite {
-    display: flex;
-    align-items: center;
-    gap: 5px;
-    flex-shrink: 0;
+    display: flex; /* Place le logo et le bouton sur une ligne. */
+    align-items: center; /* Aligne ces éléments verticalement. */
+    gap: 5px; /* Ajoute un petit espace entre eux. */
+    flex-shrink: 0; /* Empêche ce groupe de rétrécir lorsque l'espace manque. */
 }
 
 /* Logo et texte */
 .logo {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    color: white;
-    text-decoration: none;
-    font-size: 23px;
-    font-weight: bold;
-    flex-shrink: 0;
+    display: flex; /* Aligne l'image du logo et son texte. */
+    align-items: center; /* Centre verticalement l'image et le texte. */
+    gap: 10px; /* Ajoute un espace entre l'image et le texte. */
+    color: white; /* Définit la couleur du texte en blanc. */
+    text-decoration: none; /* Supprime le soulignement du lien. */
+    font-size: 23px; /* Définit la taille du texte du logo. */
+    font-weight: bold; /* Met le texte en gras. */
+    flex-shrink: 0; /* Empêche le logo de rétrécir. */
 }
 
 /* Image du logo */
 .logo img {
-    width: 42px;
-    height: 42px;
-    object-fit: cover;
-    border-radius: 50%;
+    width: 42px; /* Définit la largeur de l'image. */
+    height: 42px; /* Définit la hauteur de l'image. */
+    object-fit: cover; /* Remplit la zone de l'image sans déformer son contenu. */
+    border-radius: 50%; /* Rend l'image circulaire. */
 }
 
 /* Bouton de traduction EN */
 #langue {
-    background-color: #E2231A;
-    color: white;
-    border: none;
-    padding: 7px 10px;
-    border-radius: 6px;
-    font-weight: bold;
-    cursor: pointer;
-    flex-shrink: 0;
+    background-color: #E2231A; /* Donne un fond rouge au bouton. */
+    color: white; /* Met le texte en blanc. */
+    border: none; /* Supprime la bordure du bouton. */
+    padding: 7px 10px; /* Ajoute de l'espace à l'intérieur du bouton. */
+    border-radius: 6px; /* Arrondit les coins du bouton. */
+    font-weight: bold; /* Met le texte en gras. */
+    cursor: pointer; /* Affiche une petite main lorsque la souris passe dessus. */
+    flex-shrink: 0; /* Empêche le bouton de rétrécir. */
 }
 
+/* Apparence du bouton lorsque la souris passe dessus. */
 #langue:hover {
-    background-color: white;
-    color: #191919;
+    background-color: white; /* Change le fond en blanc. */
+    color: #191919; /* Change le texte en noir. */
 }
 
 /* Liens des pages */
 .menu ul {
-    list-style: none;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 25px;
+    list-style: none; /* Supprime les puces de la liste. */
+    display: flex; /* Place les liens sur une ligne. */
+    align-items: center; /* Aligne les liens verticalement. */
+    justify-content: center; /* Centre les liens horizontalement. */
+    gap: 25px; /* Ajoute un espace entre chaque lien. */
 }
 
+/* Apparence générale des liens du menu. */
 .menu a {
-    color: white;
-    text-decoration: none;
-    font-weight: bold;
-    font-size: calc(16px * var(--taille-texte));
+    color: white; /* Met les liens en blanc. */
+    text-decoration: none; /* Supprime leur soulignement. */
+    font-weight: bold; /* Met les liens en gras. */
+    font-size: calc(16px * var(--taille-texte)); /* Adapte la taille des liens à la variable de taille du texte. */
 }
 
 /* Survol des liens */
 .menu a:hover {
-    color: #E2231A;
+    color: #E2231A; /* Passe le lien en rouge lorsque la souris le survole. */
 }
 
 /* Page sélectionnée */
 .menu a.actif {
-    color: #E2231A;
+    color: #E2231A; /* Affiche le lien de la page actuelle en rouge. */
 }
 
 /* Boutons du menu */
 .outils {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    flex-shrink: 0;
+    display: flex; /* Place les boutons des outils sur une ligne. */
+    align-items: center; /* Les aligne verticalement au centre. */
+    gap: 8px; /* Ajoute un espace entre les boutons. */
+    flex-shrink: 0; /* Empêche le groupe de boutons de rétrécir. */
 }
 
 .outils button {
-    background-color: white;
-    color: #191919;
-    border: none;
-    padding: 8px 12px;
-    border-radius: 5px;
-    cursor: pointer;
-    font-weight: bold;
+    background-color: white; /* Donne un fond blanc aux boutons. */
+    color: #191919; /* Met leur texte en noir. */
+    border: none; /* Supprime leur bordure. */
+    padding: 8px 12px; /* Définit l'espace intérieur des boutons. */
+    border-radius: 5px; /* Arrondit les coins. */
+    cursor: pointer; /* Affiche une main au survol. */
+    font-weight: bold; /* Met le texte en gras. */
 }
 
 .outils button:hover {
-    background-color: #E2231A;
-    color: white;
+    background-color: #E2231A; /* Passe le fond en rouge au survol. */
+    color: white; /* Passe le texte en blanc au survol. */
 }
 
 /* =========================================
    EN-TETE DES PAGES
 ========================================= */
 
+/* Style de la partie supérieure de chaque page. */
 header {
-    background-color: #E2231A;
-    color: white;
-    text-align: center;
-    padding: 50px 20px;
+    background-color: #E2231A; /* Donne un fond rouge à l'en-tête. */
+    color: white; /* Met le texte en blanc. */
+    text-align: center; /* Centre le texte horizontalement. */
+    padding: 50px 20px; /* Ajoute de l'espace intérieur en haut, en bas et sur les côtés. */
 }
 
 header h1 {
-    font-size: calc(36px * var(--taille-texte));
-    margin-bottom: 15px;
+    font-size: calc(36px * var(--taille-texte)); /* Définit une taille de titre qui peut être adaptée. */
+    margin-bottom: 15px; /* Ajoute un espace sous le titre. */
 }
 
 header p {
-    font-size: calc(17px * var(--taille-texte));
-    max-width: 800px;
-    margin: auto;
+    font-size: calc(17px * var(--taille-texte)); /* Adapte la taille du paragraphe à la variable CSS. */
+    max-width: 800px; /* Empêche le paragraphe de devenir trop large. */
+    margin: auto; /* Centre le paragraphe horizontalement. */
 }
 
 /* =========================================
    CONTENU PRINCIPAL
 ========================================= */
 
+/* Zone principale contenant le contenu de la page. */
 main {
-    max-width: 1100px;
-    margin: 30px auto;
-    padding: 20px;
+    max-width: 1100px; /* Limite la largeur maximale du contenu. */
+    margin: 30px auto; /* Ajoute une marge verticale et centre le contenu horizontalement. */
+    padding: 20px; /* Ajoute un espace intérieur. */
 }
 
 /* Sections */
 main section {
-    background-color: white;
-    padding: 25px;
-    margin-bottom: 25px;
-    border-radius: 8px;
+    background-color: white; /* Donne un fond blanc aux sections. */
+    padding: 25px; /* Ajoute de l'espace à l'intérieur de chaque section. */
+    margin-bottom: 25px; /* Sépare les sections verticalement. */
+    border-radius: 8px; /* Arrondit les coins des sections. */
 }
 
 /* Titres */
 h2 {
-    color: #E2231A;
-    margin-bottom: 15px;
-    font-size: calc(25px * var(--taille-texte));
+    color: #E2231A; /* Met les titres de niveau 2 en rouge. */
+    margin-bottom: 15px; /* Ajoute un espace sous les titres. */
+    font-size: calc(25px * var(--taille-texte)); /* Adapte leur taille grâce à la variable CSS. */
 }
 
 h3 {
-    color: #191919;
-    margin-bottom: 10px;
-    font-size: calc(20px * var(--taille-texte));
+    color: #191919; /* Met les titres de niveau 3 en noir. */
+    margin-bottom: 10px; /* Ajoute un espace sous les titres. */
+    font-size: calc(20px * var(--taille-texte)); /* Adapte leur taille grâce à la variable CSS. */
 }
 
 /* Paragraphes */
 p {
-    margin-bottom: 15px;
-    font-size: calc(16px * var(--taille-texte));
+    margin-bottom: 15px; /* Ajoute un espace sous chaque paragraphe. */
+    font-size: calc(16px * var(--taille-texte)); /* Adapte la taille du texte. */
 }
 
 /* Liens dans le contenu */
 main a {
-    color: #E2231A;
-    font-weight: bold;
+    color: #E2231A; /* Met les liens du contenu en rouge. */
+    font-weight: bold; /* Met les liens en gras. */
 }
 
 /* =========================================
    LISTES
 ========================================= */
 
+/* Style de la liste utilisée dans le contenu. */
 .liste-simple {
-    padding-left: 25px;
-    margin-bottom: 15px;
+    padding-left: 25px; /* Décale la liste vers la droite pour laisser la place aux numéros ou aux puces. */
+    margin-bottom: 15px; /* Ajoute un espace sous la liste. */
 }
 
 .liste-simple li {
-    margin-bottom: 8px;
-    font-size: calc(16px * var(--taille-texte));
+    margin-bottom: 8px; /* Sépare les éléments de la liste. */
+    font-size: calc(16px * var(--taille-texte)); /* Adapte la taille du texte de la liste. */
 }
 
 /* =========================================
    IMAGES ET VIDEOS
 ========================================= */
 
+/* Style général des images situées dans le contenu principal. */
 main img {
-    max-width: 100%;
-    height: auto;
-    display: block;
-    border-radius: 6px;
+    max-width: 100%; /* Empêche les images de dépasser la largeur de leur conteneur. */
+    height: auto; /* Conserve les proportions de l'image. */
+    display: block; /* Affiche l'image comme un bloc. */
+    border-radius: 6px; /* Arrondit légèrement les coins. */
 }
 
 /* Vidéo YouTube */
 .video {
-    display: flex;
-    justify-content: center;
-    margin-top: 20px;
+    display: flex; /* Active Flexbox pour positionner la vidéo. */
+    justify-content: center; /* Centre la vidéo horizontalement. */
+    margin-top: 20px; /* Ajoute un espace au-dessus de la vidéo. */
 }
 
 .video iframe {
-    width: 100%;
-    max-width: 650px;
-    aspect-ratio: 16 / 9;
-    border: none;
-    border-radius: 8px;
+    width: 100%; /* Permet à la vidéo d'utiliser toute la largeur disponible. */
+    max-width: 650px; /* Limite sa largeur maximale. */
+    aspect-ratio: 16 / 9; /* Conserve les proportions classiques d'une vidéo. */
+    border: none; /* Supprime la bordure de l'iframe. */
+    border-radius: 8px; /* Arrondit les coins de la vidéo. */
 }
 
 /* =========================================
@@ -239,83 +249,83 @@ main img {
 
 /* Carrousel */
 .carrousel {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 15px;
-    width: 100%;
+    display: flex; /* Place les images et les flèches sur une ligne. */
+    align-items: center; /* Centre les éléments verticalement. */
+    justify-content: center; /* Centre le carrousel horizontalement. */
+    gap: 15px; /* Ajoute un espace entre les éléments. */
+    width: 100%; /* Utilise toute la largeur disponible. */
 }
 
 /* Fenêtre du carrousel */
 .fenetre-carrousel {
-    width: 400px;
-    max-width: 75%;
-    min-width: 0;
-    overflow: hidden;
-    flex-shrink: 1;
-    border-radius: 10px;
-    touch-action: pan-y;
+    width: 400px; /* Définit une largeur de 400 pixels. */
+    max-width: 75%; /* Empêche la fenêtre de dépasser 75 % de son conteneur. */
+    min-width: 0; /* Autorise la fenêtre à rétrécir si nécessaire. */
+    overflow: hidden; /* Cache les parties des images qui dépassent de la fenêtre. */
+    flex-shrink: 1; /* Autorise la fenêtre à rétrécir. */
+    border-radius: 10px; /* Arrondit les coins de la fenêtre. */
+    touch-action: pan-y; /* Autorise le défilement vertical sur écran tactile. */
 }
 
 /* Bande des images */
 .images {
-    display: flex;
-    width: 100%;
-    gap: 0;
-    transition: transform 0.4s ease;
+    display: flex; /* Place toutes les images côte à côte. */
+    width: 100%; /* Donne à la bande toute la largeur de la fenêtre. */
+    gap: 0; /* Ne met aucun espace entre les images. */
+    transition: transform 0.4s ease; /* Anime le déplacement des images pendant 0,4 seconde. */
 }
 
 /* Chaque image */
 .images img {
-    flex: 0 0 100%;
-    width: 100%;
-    height: auto;
-    aspect-ratio: 2 / 3;
-    object-fit: contain;
-    border-radius: 10px;
+    flex: 0 0 100%; /* Empêche chaque image de rétrécir et lui donne 100 % de la largeur disponible. */
+    width: 100%; /* Donne à chaque image toute la largeur de la fenêtre. */
+    height: auto; /* Conserve les proportions de l'image. */
+    aspect-ratio: 2 / 3; /* Définit un format vertical de 2 unités de largeur pour 3 de hauteur. */
+    object-fit: contain; /* Affiche l'image entière sans la couper. */
+    border-radius: 10px; /* Arrondit les coins des images. */
 }
 
 /* Flèches */
 .fleche {
-    background-color: #191919;
-    color: white;
-    border: none;
-    padding: 12px 18px;
-    font-size: 20px;
-    border-radius: 6px;
-    cursor: pointer;
-    flex-shrink: 0;
+    background-color: #191919; /* Donne un fond noir aux flèches. */
+    color: white; /* Met leur symbole en blanc. */
+    border: none; /* Supprime leur bordure. */
+    padding: 12px 18px; /* Définit leur espace intérieur. */
+    font-size: 20px; /* Définit la taille du symbole. */
+    border-radius: 6px; /* Arrondit les coins. */
+    cursor: pointer; /* Affiche une main au survol. */
+    flex-shrink: 0; /* Empêche les flèches de rétrécir. */
 }
 
 .fleche:hover {
-    background-color: #E2231A;
+    background-color: #E2231A; /* Change leur fond en rouge au survol. */
 }
 
 /* Compteur */
 .compteur {
-    text-align: center;
-    font-weight: bold;
-    margin-top: 15px;
+    text-align: center; /* Centre le compteur horizontalement. */
+    font-weight: bold; /* Met le texte en gras. */
+    margin-top: 15px; /* Ajoute un espace au-dessus du compteur. */
 }
 
 /* Partie achat des Robux */
 .achat-robux {
-    margin-top: 25px;
+    margin-top: 25px; /* Ajoute un espace avant la partie consacrée à l'achat des Robux. */
 }
 
 /* Étapes d'achat */
 .etapes {
-    display: flex;
-    flex-direction: column;
-    gap: 25px;
+    display: flex; /* Active Flexbox pour organiser les étapes. */
+    flex-direction: column; /* Place les étapes les unes sous les autres. */
+    gap: 25px; /* Ajoute un espace entre chaque étape. */
 }
 
 .etapes img {
-    max-width: 350px;
-    width: 100%;
-    height: auto;
-    margin: 10px auto;
-    object-fit: contain;
+    max-width: 350px; /* Limite la largeur des images à 350 pixels. */
+    width: 100%; /* Autorise l'image à utiliser toute la largeur disponible. */
+    height: auto; /* Conserve les proportions de l'image. */
+    margin: 10px auto; /* Ajoute une marge et centre l'image horizontalement. */
+    object-fit: contain; /* Affiche l'image entière sans la couper. */
 }
 
 /* =========================================
@@ -324,104 +334,107 @@ main img {
 
 /* Articles des jeux */
 article {
-    background-color: #F2F2F2;
-    padding: 15px;
-    margin-top: 15px;
-    border-radius: 8px;
+    background-color: #F2F2F2; /* Donne un fond gris clair aux articles. */
+    padding: 15px; /* Ajoute un espace intérieur. */
+    margin-top: 15px; /* Sépare l'article de l'élément précédent. */
+    border-radius: 8px; /* Arrondit les coins. */
 }
 
 /* Images des jeux */
 article img {
-    width: 100%;
-    max-width: 250px;
-    margin-bottom: 10px;
+    width: 100%; /* Permet à l'image d'utiliser toute la largeur disponible. */
+    max-width: 250px; /* Limite sa largeur à 250 pixels. */
+    margin-bottom: 10px; /* Ajoute un espace sous l'image. */
 }
 
 /* Filtres des jeux */
 .filtres-jeux {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 10px;
-    margin-bottom: 25px;
+    display: flex; /* Place les boutons de filtre sur une ligne lorsque l'espace le permet. */
+    flex-wrap: wrap; /* Autorise les boutons à passer à la ligne si nécessaire. */
+    justify-content: center; /* Centre les boutons horizontalement. */
+    gap: 10px; /* Ajoute un espace entre les boutons. */
+    margin-bottom: 25px; /* Ajoute un espace sous les filtres. */
 }
 
 /* Boutons des genres */
 .filtres-jeux button {
-    background-color: #191919;
-    color: white;
-    border: none;
-    padding: 10px 18px;
-    border-radius: 5px;
-    cursor: pointer;
-    font-weight: bold;
+    background-color: #191919; /* Donne un fond noir aux boutons. */
+    color: white; /* Met leur texte en blanc. */
+    border: none; /* Supprime leur bordure. */
+    padding: 10px 18px; /* Définit leur espace intérieur. */
+    border-radius: 5px; /* Arrondit les coins. */
+    cursor: pointer; /* Affiche une main au survol. */
+    font-weight: bold; /* Met le texte en gras. */
 }
 
 /* Survol et genre sélectionné */
 .filtres-jeux button:hover,
 .filtres-jeux button.filtre-actif {
-    background-color: #E2231A;
+    background-color: #E2231A; /* Met le bouton en rouge au survol ou lorsqu'il est sélectionné. */
 }
 
 /* =========================================
    PIED DE PAGE
 ========================================= */
 
+/* Style de la partie située tout en bas du site. */
 footer {
-    background-color: #191919;
-    color: white;
-    text-align: center;
-    padding: 20px;
-    margin-top: 40px;
+    background-color: #191919; /* Donne un fond noir au pied de page. */
+    color: white; /* Met le texte en blanc. */
+    text-align: center; /* Centre le texte. */
+    padding: 20px; /* Ajoute un espace intérieur. */
+    margin-top: 40px; /* Sépare le pied de page du contenu précédent. */
 }
 
 footer p {
-    margin: 0;
+    margin: 0; /* Supprime la marge sous les paragraphes du pied de page. */
 }
 
 /* =========================================
    MODE SOMBRE
 ========================================= */
 
+/* Ces règles s'appliquent lorsque la classe mode-sombre est ajoutée au body. */
 body.mode-sombre {
-    background-color: #191919;
-    color: white;
+    background-color: #191919; /* Passe le fond général en noir. */
+    color: white; /* Passe le texte général en blanc. */
 }
 
 body.mode-sombre main section {
-    background-color: #292929;
-    color: white;
+    background-color: #292929; /* Assombrit le fond des sections. */
+    color: white; /* Met leur texte en blanc. */
 }
 
 body.mode-sombre article {
-    background-color: #383838;
-    color: white;
+    background-color: #383838; /* Donne un fond gris foncé aux articles. */
+    color: white; /* Met leur texte en blanc. */
 }
 
 body.mode-sombre h2 {
-    color: #E2231A;
+    color: #E2231A; /* Conserve les titres h2 en rouge. */
 }
 
 body.mode-sombre h3 {
-    color: white;
+    color: white; /* Passe les titres h3 en blanc. */
 }
 
 body.mode-sombre main a {
-    color: #FF5555;
+    color: #FF5555; /* Éclaircit les liens pour qu'ils restent visibles sur le fond sombre. */
 }
 
 /* =========================================
    ADAPTATION AUX TABLETTES
 ========================================= */
 
+/* Cette règle s'active lorsque la largeur de l'écran est inférieure ou égale à 900 pixels. */
 @media screen and (max-width: 900px) {
     .menu {
-        flex-wrap: wrap;
-        justify-content: center;
+        flex-wrap: wrap; /* Autorise les éléments du menu à passer sur plusieurs lignes. */
+        justify-content: center; /* Centre les éléments du menu. */
     }
 
     .menu ul {
-        gap: 15px;
+        gap: 15px; /* Réduit l'espace entre les liens du menu. */
     }
 }
 
@@ -429,68 +442,160 @@ body.mode-sombre main a {
    ADAPTATION AUX TELEPHONES
 ========================================= */
 
+/* Ces règles s'activent lorsque la largeur de l'écran est inférieure ou égale à 600 pixels. */
 @media screen and (max-width: 600px) {
 
     /* Menu */
     .menu {
-        flex-direction: column;
-        gap: 15px;
+        flex-direction: column; /* Place les éléments du menu les uns sous les autres. */
+        gap: 15px; /* Ajoute un espace entre les éléments. */
     }
 
     .identite {
-        justify-content: center;
+        justify-content: center; /* Centre le logo et le bouton de langue. */
     }
 
     .menu ul {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px;
+        flex-wrap: wrap; /* Autorise les liens à passer sur plusieurs lignes. */
+        justify-content: center; /* Centre les liens. */
+        gap: 15px; /* Définit l'espace entre les liens. */
     }
 
     .menu a {
-        font-size: 14px;
+        font-size: 14px; /* Réduit la taille des liens sur téléphone. */
     }
 
     /* En-tête */
     header {
-        padding: 35px 15px;
+        padding: 35px 15px; /* Réduit les espaces intérieurs de l'en-tête. */
     }
 
     header h1 {
-        font-size: 27px;
+        font-size: 27px; /* Réduit la taille du grand titre. */
     }
 
     /* Contenu */
     main {
-        padding: 10px;
+        padding: 10px; /* Réduit l'espace intérieur du contenu principal. */
     }
 
     main section {
-        padding: 15px;
+        padding: 15px; /* Réduit l'espace intérieur des sections. */
     }
 
     /* Carrousel */
     .carrousel {
-        gap: 8px;
+        gap: 8px; /* Réduit l'espace entre les images et les flèches. */
     }
 
     .fenetre-carrousel {
-        width: 400px;
-        max-width: 75%;
+        width: 400px; /* Définit la largeur de référence de la fenêtre. */
+        max-width: 75%; /* Limite sa largeur à 75 % de l'espace disponible. */
     }
 
     .fleche {
-        padding: 8px 10px;
-        font-size: 16px;
+        padding: 8px 10px; /* Réduit l'espace intérieur des flèches. */
+        font-size: 16px; /* Réduit la taille des symboles. */
     }
 
     /* Images Robux */
     .etapes img {
-        max-width: 100%;
+        max-width: 100%; /* Autorise les images à utiliser toute la largeur disponible. */
     }
 
     /* Boutons du menu */
     .outils {
-        justify-content: center;
+        justify-content: center; /* Centre les boutons des outils. */
     }
+}
+
+
+/* OFFRE DE NOTIFICATIONS - DEMONSTRATION DARK PATTERN */
+/* Cette partie met en forme la zone qui présente la démonstration du dark pattern. */
+
+.offre-notifications {
+    max-width: 750px; /* Limite la largeur de l'offre. */
+    margin: 50px auto; /* Ajoute de l'espace autour et centre le bloc horizontalement. */
+    padding: 30px; /* Ajoute un espace entre le contenu et les bords. */
+    border: 1px solid #d6d6d6; /* Ajoute une bordure grise fine. */
+    border-radius: 14px; /* Arrondit les coins du bloc. */
+    background: var(--fond-section, #f5f5f5); /* Utilise la variable --fond-section si elle existe, sinon utilise un gris clair. */
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08); /* Ajoute une ombre légère sous le bloc. */
+}
+
+.offre-contenu h2 {
+    margin-top: 15px; /* Ajoute un espace au-dessus du titre de l'offre. */
+}
+
+.offre-badge {
+    display: inline-block; /* Permet de garder le badge sur la ligne tout en contrôlant ses dimensions. */
+    padding: 6px 12px; /* Ajoute de l'espace intérieur. */
+    border-radius: 20px; /* Arrondit fortement les coins pour donner une forme de badge. */
+    background: #e5e5e5; /* Donne un fond gris clair au badge. */
+    font-size: 12px; /* Réduit la taille du texte du badge. */
+    font-weight: bold; /* Met le texte en gras. */
+    letter-spacing: 1px; /* Augmente l'espace entre les lettres. */
+}
+
+.offre-avantage {
+    margin: 20px 0; /* Ajoute des marges au-dessus et en dessous. */
+    padding: 15px; /* Ajoute un espace intérieur. */
+    border-radius: 8px; /* Arrondit les coins. */
+    background: rgba(128, 128, 128, 0.10); /* Donne un fond gris transparent. */
+}
+
+.offre-avantage ul {
+    margin-bottom: 0; /* Supprime la marge inférieure de la liste. */
+}
+
+.option-notifications {
+    display: flex; /* Place la case et son texte avec Flexbox. */
+    align-items: flex-start; /* Aligne les éléments en haut. */
+    gap: 12px; /* Ajoute un espace entre la case et le texte. */
+    margin: 20px 0; /* Ajoute des marges verticales. */
+    cursor: pointer; /* Affiche une main lorsque la souris passe sur l'option. */
+}
+
+.option-notifications input {
+    margin-top: 4px; /* Décale légèrement la case vers le bas. */
+    width: 18px; /* Définit la largeur de la case. */
+    height: 18px; /* Définit sa hauteur. */
+    flex-shrink: 0; /* Empêche la case de rétrécir. */
+}
+
+.option-notifications span {
+    display: flex; /* Active Flexbox pour organiser les textes. */
+    flex-direction: column; /* Place les textes les uns sous les autres. */
+    gap: 5px; /* Ajoute un espace entre ces textes. */
+}
+
+.option-notifications small {
+    opacity: 0.7; /* Rend le petit texte légèrement transparent. */
+}
+
+.bouton-notifications {
+    width: 100%; /* Donne au bouton toute la largeur disponible. */
+    padding: 13px; /* Ajoute de l'espace intérieur. */
+    border: none; /* Supprime la bordure. */
+    border-radius: 8px; /* Arrondit les coins. */
+    background: #333; /* Donne un fond gris très foncé. */
+    color: white; /* Met le texte en blanc. */
+    font-size: 16px; /* Définit la taille du texte. */
+    font-weight: bold; /* Met le texte en gras. */
+    cursor: pointer; /* Affiche une main au survol. */
+}
+
+.bouton-notifications:hover {
+    opacity: 0.85; /* Rend légèrement le bouton transparent au survol. */
+}
+
+#message-notifications {
+    margin-top: 15px; /* Ajoute un espace au-dessus du message de confirmation. */
+    font-weight: bold; /* Met le message en gras. */
+}
+
+.mention-notifications {
+    margin-top: 20px; /* Ajoute un espace au-dessus de la mention. */
+    font-size: 12px; /* Réduit la taille du texte. */
+    opacity: 0.7; /* Rend le texte légèrement transparent. */
 }
